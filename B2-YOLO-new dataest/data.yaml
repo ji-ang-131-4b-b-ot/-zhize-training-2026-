@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 47
+names: ['Bicycle', 'Bike', 'Car', 'Excavator', 'Gloves', 'Hardhat', 'Ladder', 'Mask', 'NO-Hardhat', 'NO-Mask', 'NO-Safety Vest', 'Pedestrian', 'Person', 'SUV', 'Safety Cone', 'Safety Vest', 'Signboard', 'Stopper', 'bicycle', 'big truck', 'bottle', 'bus', 'car', 'chair', 'diningtable', 'dump truck', 'face', 'fire hydrant', 'head', 'machinery', 'mini-van', 'motorbike', 'person', 'pottedplant', 'sedan', 'semi', 'torso', 'traffic signal', 'trailer', 'train', 'truck', 'truck-l-', 'truck-m-', 'truck-s-', 'van', 'vehicle', 'wheel loader']
+
+roboflow:
+  workspace: -6ajzu
+  project: b2-yolo
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/-6ajzu/b2-yolo/dataset/3
